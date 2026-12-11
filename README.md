@@ -1,6 +1,6 @@
 # AutoAugment: implementation and experiments
 
-This repository contains a notebook-based implementation of AutoAugment, including image augmentation operations, a recurrent controller that samples policies, and a WideResNet child model trained to evaluate candidate policies.
+This repository contains a notebook-based implementation of AutoAugment, including image augmentation operations, a recurrent controller that samples policies, and a WideResNet child model trained to evaluate candidate policies. Refined using AI.
 
 ## Start here
 
